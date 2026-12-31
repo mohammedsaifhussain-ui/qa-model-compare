@@ -1,0 +1,14 @@
+{
+  "gemini-3.1-flash-lite": {
+    "n": 12,
+    "avg_keyword_f1": 0.39
+  },
+  "openai/gpt-oss-120b": {
+    "n": 12,
+    "avg_keyword_f1": 0.433
+  },
+  "qwen2.5:3b-instruct": {
+    "n": 12,
+    "avg_keyword_f1": 0.432
+  }
+}

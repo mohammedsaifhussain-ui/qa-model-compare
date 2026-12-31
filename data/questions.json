@@ -1,0 +1,14 @@
+﻿[
+  {"id": 1, "question": "What is the capital of Australia?", "reference": "Canberra is the capital of Australia, not Sydney."},
+  {"id": 2, "question": "Explain the difference between supervised and unsupervised learning in 3 sentences.", "reference": "Supervised learning uses labeled data with known outputs. Unsupervised learning finds patterns in unlabeled data. Supervised predicts labels; unsupervised clusters or reduces dimensions."},
+  {"id": 3, "question": "Write a Python function that returns the factorial of n using recursion.", "reference": "def factorial(n): return 1 if n <= 1 else n * factorial(n-1)"},
+  {"id": 4, "question": "What is the time complexity of binary search?", "reference": "Binary search runs in O(log n) time because it halves the search space each step."},
+  {"id": 5, "question": "Who wrote the play Hamlet?", "reference": "William Shakespeare wrote Hamlet."},
+  {"id": 6, "question": "Convert 100 degrees Celsius to Fahrenheit.", "reference": "100 C equals 212 Fahrenheit using F = C * 9/5 + 32."},
+  {"id": 7, "question": "What is the difference between TCP and UDP?", "reference": "TCP is connection-oriented and reliable with ordering. UDP is connectionless and faster but unreliable."},
+  {"id": 8, "question": "Define overfitting in machine learning and one way to prevent it.", "reference": "Overfitting is when a model fits training data too closely and generalizes poorly. Regularization, dropout, or more data can prevent it."},
+  {"id": 9, "question": "What does HTTP status code 404 mean?", "reference": "404 means Not Found - the server cannot find the requested resource."},
+  {"id": 10, "question": "Summarize what a transformer model is in two sentences.", "reference": "A transformer is a neural network architecture based on self-attention. It processes sequences in parallel and powers modern LLMs."},
+  {"id": 11, "question": "What is the derivative of sin(x) * x^2?", "reference": "Using product rule: x^2 cos(x) + 2x sin(x)."},
+  {"id": 12, "question": "Name two differences between SQL and NoSQL databases.", "reference": "SQL databases are relational with fixed schemas and use tables. NoSQL databases are non-relational, schema-flexible, and use documents, key-value, or graphs."}
+]
